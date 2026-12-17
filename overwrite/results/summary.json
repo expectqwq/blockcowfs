@@ -1,0 +1,219 @@
+{
+  "boots": 3,
+  "samples": 63,
+  "block_operations": 480,
+  "block_checks": 2652,
+  "block_shared_data_pages": 4095,
+  "rows": [
+    {
+      "workload": "byte",
+      "mode": "eager",
+      "copied": 16777216,
+      "alloc": 4096,
+      "clones": 16,
+      "root_alloc": 1,
+      "open_us": 46172.268,
+      "total_us": 46397.5
+    },
+    {
+      "workload": "byte",
+      "mode": "lazy",
+      "copied": 16777216,
+      "alloc": 4096,
+      "clones": 16,
+      "root_alloc": 1,
+      "open_us": 405.55,
+      "total_us": 43078.48
+    },
+    {
+      "workload": "byte",
+      "mode": "block",
+      "copied": 4096,
+      "alloc": 1,
+      "clones": 1,
+      "root_alloc": 1,
+      "open_us": 539.699,
+      "total_us": 729.087
+    },
+    {
+      "workload": "again",
+      "mode": "eager",
+      "copied": 0,
+      "alloc": 0,
+      "clones": 0,
+      "root_alloc": 0,
+      "open_us": 131.893,
+      "total_us": 254.901
+    },
+    {
+      "workload": "again",
+      "mode": "lazy",
+      "copied": 0,
+      "alloc": 0,
+      "clones": 0,
+      "root_alloc": 0,
+      "open_us": 140.4,
+      "total_us": 370.545
+    },
+    {
+      "workload": "again",
+      "mode": "block",
+      "copied": 0,
+      "alloc": 0,
+      "clones": 0,
+      "root_alloc": 0,
+      "open_us": 126.381,
+      "total_us": 234.134
+    },
+    {
+      "workload": "open_only",
+      "mode": "eager",
+      "copied": 16777216,
+      "alloc": 4096,
+      "clones": 16,
+      "root_alloc": 1,
+      "open_us": 46178.506,
+      "total_us": 46220.045
+    },
+    {
+      "workload": "open_only",
+      "mode": "lazy",
+      "copied": 0,
+      "alloc": 0,
+      "clones": 0,
+      "root_alloc": 1,
+      "open_us": 642.286,
+      "total_us": 672.893
+    },
+    {
+      "workload": "open_only",
+      "mode": "block",
+      "copied": 0,
+      "alloc": 0,
+      "clones": 0,
+      "root_alloc": 1,
+      "open_us": 586.076,
+      "total_us": 610.515
+    },
+    {
+      "workload": "cross_page",
+      "mode": "eager",
+      "copied": 16777216,
+      "alloc": 4096,
+      "clones": 16,
+      "root_alloc": 1,
+      "open_us": 44364.903,
+      "total_us": 44454.317
+    },
+    {
+      "workload": "cross_page",
+      "mode": "lazy",
+      "copied": 16777216,
+      "alloc": 4096,
+      "clones": 16,
+      "root_alloc": 1,
+      "open_us": 593.905,
+      "total_us": 44745.799
+    },
+    {
+      "workload": "cross_page",
+      "mode": "block",
+      "copied": 8192,
+      "alloc": 2,
+      "clones": 1,
+      "root_alloc": 1,
+      "open_us": 507.219,
+      "total_us": 609.378
+    },
+    {
+      "workload": "cross_node",
+      "mode": "eager",
+      "copied": 16777216,
+      "alloc": 4096,
+      "clones": 16,
+      "root_alloc": 1,
+      "open_us": 45705.361,
+      "total_us": 45809.229
+    },
+    {
+      "workload": "cross_node",
+      "mode": "lazy",
+      "copied": 16777216,
+      "alloc": 4096,
+      "clones": 16,
+      "root_alloc": 1,
+      "open_us": 565.249,
+      "total_us": 45478.209
+    },
+    {
+      "workload": "cross_node",
+      "mode": "block",
+      "copied": 8192,
+      "alloc": 2,
+      "clones": 2,
+      "root_alloc": 1,
+      "open_us": 363.846,
+      "total_us": 482.638
+    },
+    {
+      "workload": "aligned",
+      "mode": "eager",
+      "copied": 16777216,
+      "alloc": 4096,
+      "clones": 16,
+      "root_alloc": 1,
+      "open_us": 46844.754,
+      "total_us": 46962.008
+    },
+    {
+      "workload": "aligned",
+      "mode": "lazy",
+      "copied": 16777216,
+      "alloc": 4096,
+      "clones": 16,
+      "root_alloc": 1,
+      "open_us": 588.41,
+      "total_us": 44095.747
+    },
+    {
+      "workload": "aligned",
+      "mode": "block",
+      "copied": 0,
+      "alloc": 1,
+      "clones": 1,
+      "root_alloc": 1,
+      "open_us": 443.903,
+      "total_us": 552.854
+    },
+    {
+      "workload": "rewrite",
+      "mode": "eager",
+      "copied": 16777216,
+      "alloc": 4096,
+      "clones": 16,
+      "root_alloc": 1,
+      "open_us": 50950.19,
+      "total_us": 122094.13
+    },
+    {
+      "workload": "rewrite",
+      "mode": "lazy",
+      "copied": 16777216,
+      "alloc": 4096,
+      "clones": 16,
+      "root_alloc": 1,
+      "open_us": 605.204,
+      "total_us": 116848.626
+    },
+    {
+      "workload": "rewrite",
+      "mode": "block",
+      "copied": 0,
+      "alloc": 4096,
+      "clones": 16,
+      "root_alloc": 1,
+      "open_us": 662.516,
+      "total_us": 121718.52
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+/module/*
+!/module/Kbuild
+!/module/blockcowfs.c
+__pycache__/
+*.pyc
+*.img
+*.tar.gz
+*.ko
+*/fresh/
+~$*
+.env

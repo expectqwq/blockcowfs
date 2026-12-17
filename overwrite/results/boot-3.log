@@ -1,0 +1,120 @@
+LAB_BOOT
+Linux (none) 6.8.0-155-generic #155-Ubuntu SMP PREEMPT_DYNAMIC Wed Dec  2 12:32:28 UTC 2026 x86_64 GNU/Linux
+/dev/root on / type ext4 (rw,relatime)
+devtmpfs on /dev type devtmpfs (rw,nosuid,noexec,relatime,size=744600k,nr_inodes=186150,mode=755,inode64)
+proc on /proc type proc (rw,relatime)
+	ext4
+nodev	yolofs
+nodev	overlay
+nodev	blockcowfs
+POLICY block
+yolo: mounted /home/lab/.yolofs/mnt
+yolo: run `yolo watch` to answer permission prompts
+yolo: snapshot 1 "initial"
+MEASURE {"alloc": 1, "clones": 1, "copied": 4096, "deep": 0, "mode": "block", "nodes": 1, "open_ns": 793182, "pages": 1, "root_alloc": 1, "roots": 1, "run": 3, "shares": 16, "total_ns": 1187137, "workload": "byte"}
+MEASURE {"alloc": 0, "clones": 0, "copied": 0, "deep": 0, "mode": "block", "nodes": 0, "open_ns": 272142, "pages": 0, "root_alloc": 0, "roots": 0, "run": 3, "shares": 0, "total_ns": 397568, "workload": "again"}
+yolo: snapshot 2 "two"
+MEASURE {"alloc": 0, "clones": 0, "copied": 0, "deep": 0, "mode": "block", "nodes": 0, "open_ns": 560884, "pages": 0, "root_alloc": 1, "roots": 1, "run": 3, "shares": 16, "total_ns": 586521, "workload": "open_only"}
+yolo: snapshot 3 "three"
+MEASURE {"alloc": 2, "clones": 1, "copied": 8192, "deep": 0, "mode": "block", "nodes": 1, "open_ns": 558714, "pages": 2, "root_alloc": 1, "roots": 1, "run": 3, "shares": 16, "total_ns": 679272, "workload": "cross_page"}
+yolo: snapshot 4 "four"
+MEASURE {"alloc": 2, "clones": 2, "copied": 8192, "deep": 0, "mode": "block", "nodes": 2, "open_ns": 417745, "pages": 2, "root_alloc": 1, "roots": 1, "run": 3, "shares": 16, "total_ns": 747636, "workload": "cross_node"}
+yolo: snapshot 5 "five"
+MEASURE {"alloc": 1, "clones": 1, "copied": 0, "deep": 0, "mode": "block", "nodes": 1, "open_ns": 443903, "pages": 1, "root_alloc": 1, "roots": 1, "run": 3, "shares": 16, "total_ns": 552854, "workload": "aligned"}
+yolo: snapshot 6 "six"
+MEASURE {"alloc": 4096, "clones": 16, "copied": 0, "deep": 0, "mode": "block", "nodes": 16, "open_ns": 1032394, "pages": 4096, "root_alloc": 1, "roots": 1, "run": 3, "shares": 16, "total_ns": 143470282, "workload": "rewrite"}
+yolo: snapshot 7 "seven"
+yolo: traveled to snapshot "initial" (1 staged change)
+yolo: snapshot 9 "fork"
+yolo: unmounted /home/lab/.yolofs/mnt
+yolo: mounted /home/lab/.yolofs/mnt
+yolo: restored staged changes from a previous session — `yolo review` to inspect
+yolo: run `yolo watch` to answer permission prompts
+yolo: snapshot 10 "removed"
+yolo: traveled to snapshot "fork" (1 staged change)
+yolo: traveled to snapshot "two" (1 staged change)
+yolo: staging discarded
+yolo: unmounted /home/lab/.yolofs/mnt
+VERIFIED {"abort": true, "after": [4099, 18, 4], "after_abort": [4101, 20, 6], "before": [4099, 18, 4], "bytes": 16777216, "delete": true, "mode": "block", "remount": true, "run": 3, "travel": [1, 9, 2], "trunc": true}
+yolo: mounted /home/lab/.yolofs/mnt
+yolo: run `yolo watch` to answer permission prompts
+yolo: committed 1 change
+yolo: unmounted /home/lab/.yolofs/mnt
+COMMIT {"mode": "block", "original_unchanged_before": true, "published": true, "reclaim": true, "run": 3}
+EDGE {"mode": "block", "reclaim": true, "run": 3, "shared_unlink": true, "sparse": true, "tail_zero": true}
+ORACLE {"actions": {"clone": 23, "truncate": 27, "unlink": 21, "write": 89}, "checks": 906, "mode": "block", "reclaim": true, "run": 3}
+POLICY eager
+yolo: mounted /home/lab/.yolofs/mnt
+yolo: run `yolo watch` to answer permission prompts
+yolo: snapshot 1 "initial"
+MEASURE {"alloc": 4096, "clones": 16, "copied": 16777216, "deep": 16, "mode": "eager", "nodes": 16, "open_ns": 46198310, "pages": 4096, "root_alloc": 1, "roots": 1, "run": 3, "shares": 0, "total_ns": 46397500, "workload": "byte"}
+MEASURE {"alloc": 0, "clones": 0, "copied": 0, "deep": 0, "mode": "eager", "nodes": 0, "open_ns": 122670, "pages": 0, "root_alloc": 0, "roots": 0, "run": 3, "shares": 0, "total_ns": 226560, "workload": "again"}
+yolo: snapshot 2 "two"
+MEASURE {"alloc": 4096, "clones": 16, "copied": 16777216, "deep": 16, "mode": "eager", "nodes": 16, "open_ns": 60658900, "pages": 4096, "root_alloc": 1, "roots": 1, "run": 3, "shares": 0, "total_ns": 60722390, "workload": "open_only"}
+yolo: snapshot 3 "three"
+MEASURE {"alloc": 4096, "clones": 16, "copied": 16777216, "deep": 16, "mode": "eager", "nodes": 16, "open_ns": 64482240, "pages": 4096, "root_alloc": 1, "roots": 1, "run": 3, "shares": 0, "total_ns": 64677600, "workload": "cross_page"}
+yolo: snapshot 4 "four"
+MEASURE {"alloc": 4096, "clones": 16, "copied": 16777216, "deep": 16, "mode": "eager", "nodes": 16, "open_ns": 56807210, "pages": 4096, "root_alloc": 1, "roots": 1, "run": 3, "shares": 0, "total_ns": 56912330, "workload": "cross_node"}
+yolo: snapshot 5 "five"
+MEASURE {"alloc": 4096, "clones": 16, "copied": 16777216, "deep": 16, "mode": "eager", "nodes": 16, "open_ns": 53075400, "pages": 4096, "root_alloc": 1, "roots": 1, "run": 3, "shares": 0, "total_ns": 53215190, "workload": "aligned"}
+yolo: snapshot 6 "six"
+MEASURE {"alloc": 4096, "clones": 16, "copied": 16777216, "deep": 16, "mode": "eager", "nodes": 16, "open_ns": 50950190, "pages": 4096, "root_alloc": 1, "roots": 1, "run": 3, "shares": 0, "total_ns": 122094130, "workload": "rewrite"}
+yolo: snapshot 7 "seven"
+yolo: traveled to snapshot "initial" (1 staged change)
+yolo: snapshot 9 "fork"
+yolo: unmounted /home/lab/.yolofs/mnt
+yolo: mounted /home/lab/.yolofs/mnt
+yolo: restored staged changes from a previous session — `yolo review` to inspect
+yolo: run `yolo watch` to answer permission prompts
+yolo: snapshot 10 "removed"
+yolo: traveled to snapshot "fork" (1 staged change)
+yolo: traveled to snapshot "two" (1 staged change)
+yolo: staging discarded
+yolo: unmounted /home/lab/.yolofs/mnt
+VERIFIED {"abort": true, "after": [4099, 18, 4], "after_abort": [8196, 35, 6], "before": [4099, 18, 4], "bytes": 16777216, "delete": true, "mode": "eager", "remount": true, "run": 3, "travel": [1, 9, 2], "trunc": true}
+yolo: mounted /home/lab/.yolofs/mnt
+yolo: run `yolo watch` to answer permission prompts
+yolo: committed 1 change
+yolo: unmounted /home/lab/.yolofs/mnt
+COMMIT {"mode": "eager", "original_unchanged_before": true, "published": true, "reclaim": true, "run": 3}
+EDGE {"mode": "eager", "reclaim": true, "run": 3, "shared_unlink": true, "sparse": true, "tail_zero": true}
+ORACLE {"actions": {"clone": 23, "truncate": 27, "unlink": 21, "write": 89}, "checks": 906, "mode": "eager", "reclaim": true, "run": 3}
+POLICY lazy
+yolo: mounted /home/lab/.yolofs/mnt
+yolo: run `yolo watch` to answer permission prompts
+yolo: snapshot 1 "initial"
+MEASURE {"alloc": 4096, "clones": 16, "copied": 16777216, "deep": 0, "mode": "lazy", "nodes": 16, "open_ns": 405550, "pages": 4096, "root_alloc": 1, "roots": 1, "run": 3, "shares": 16, "total_ns": 43078480, "workload": "byte"}
+MEASURE {"alloc": 0, "clones": 0, "copied": 0, "deep": 0, "mode": "lazy", "nodes": 0, "open_ns": 140400, "pages": 0, "root_alloc": 0, "roots": 0, "run": 3, "shares": 0, "total_ns": 251660, "workload": "again"}
+yolo: snapshot 2 "two"
+MEASURE {"alloc": 0, "clones": 0, "copied": 0, "deep": 0, "mode": "lazy", "nodes": 0, "open_ns": 748080, "pages": 0, "root_alloc": 1, "roots": 1, "run": 3, "shares": 16, "total_ns": 786980, "workload": "open_only"}
+yolo: snapshot 3 "three"
+MEASURE {"alloc": 4096, "clones": 16, "copied": 16777216, "deep": 0, "mode": "lazy", "nodes": 16, "open_ns": 813670, "pages": 4096, "root_alloc": 1, "roots": 1, "run": 3, "shares": 16, "total_ns": 49278200, "workload": "cross_page"}
+yolo: snapshot 4 "four"
+MEASURE {"alloc": 4096, "clones": 16, "copied": 16777216, "deep": 0, "mode": "lazy", "nodes": 16, "open_ns": 415520, "pages": 4096, "root_alloc": 1, "roots": 1, "run": 3, "shares": 16, "total_ns": 47219860, "workload": "cross_node"}
+yolo: snapshot 5 "five"
+MEASURE {"alloc": 4096, "clones": 16, "copied": 16777216, "deep": 0, "mode": "lazy", "nodes": 16, "open_ns": 588410, "pages": 4096, "root_alloc": 1, "roots": 1, "run": 3, "shares": 16, "total_ns": 47097020, "workload": "aligned"}
+yolo: snapshot 6 "six"
+MEASURE {"alloc": 4096, "clones": 16, "copied": 16777216, "deep": 0, "mode": "lazy", "nodes": 16, "open_ns": 659660, "pages": 4096, "root_alloc": 1, "roots": 1, "run": 3, "shares": 16, "total_ns": 117024490, "workload": "rewrite"}
+yolo: snapshot 7 "seven"
+yolo: traveled to snapshot "initial" (1 staged change)
+yolo: snapshot 9 "fork"
+yolo: unmounted /home/lab/.yolofs/mnt
+yolo: mounted /home/lab/.yolofs/mnt
+yolo: restored staged changes from a previous session — `yolo review` to inspect
+yolo: run `yolo watch` to answer permission prompts
+yolo: snapshot 10 "removed"
+yolo: traveled to snapshot "fork" (1 staged change)
+yolo: traveled to snapshot "two" (1 staged change)
+yolo: staging discarded
+yolo: unmounted /home/lab/.yolofs/mnt
+VERIFIED {"abort": true, "after": [4099, 18, 4], "after_abort": [8196, 35, 6], "before": [4099, 18, 4], "bytes": 16777216, "delete": true, "mode": "lazy", "remount": true, "run": 3, "travel": [1, 9, 2], "trunc": true}
+yolo: mounted /home/lab/.yolofs/mnt
+yolo: run `yolo watch` to answer permission prompts
+yolo: committed 1 change
+yolo: unmounted /home/lab/.yolofs/mnt
+COMMIT {"mode": "lazy", "original_unchanged_before": true, "published": true, "reclaim": true, "run": 3}
+EDGE {"mode": "lazy", "reclaim": true, "run": 3, "shared_unlink": true, "sparse": true, "tail_zero": true}
+ORACLE {"actions": {"clone": 23, "truncate": 27, "unlink": 21, "write": 89}, "checks": 906, "mode": "lazy", "reclaim": true, "run": 3}
+BLOCKCOW PASS
+LAB_EXIT=0
+[   26.082254] reboot: Power down

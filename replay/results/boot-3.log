@@ -1,0 +1,30 @@
+LAB_BOOT
+Linux (none) 6.8.0-155-generic #155-Ubuntu SMP PREEMPT_DYNAMIC Wed Dec  2 12:32:28 UTC 2026 x86_64 GNU/Linux
+/dev/root on / type ext4 (rw,relatime)
+devtmpfs on /dev type devtmpfs (rw,nosuid,noexec,relatime,size=744600k,nr_inodes=186150,mode=755,inode64)
+proc on /proc type proc (rw,relatime)
+	ext4
+nodev	yolofs
+nodev	overlay
+nodev	blockcowfs
+POLICY eager
+TIMING {"boot": 3, "bytes_copied": 16777216, "data_pages": 4096, "direct_first": 1, "direct_ns": 128601, "index": 0, "mode": "eager", "nodes": 16, "view_ns": 41985911}
+TIMING {"boot": 3, "bytes_copied": 16777216, "data_pages": 4096, "direct_first": 0, "direct_ns": 86526, "index": 1, "mode": "eager", "nodes": 16, "view_ns": 42266323}
+TIMING {"boot": 3, "bytes_copied": 16777216, "data_pages": 4096, "direct_first": 1, "direct_ns": 104774, "index": 2, "mode": "eager", "nodes": 16, "view_ns": 42497300}
+TIMING {"boot": 3, "bytes_copied": 16777216, "data_pages": 4096, "direct_first": 0, "direct_ns": 107426, "index": 3, "mode": "eager", "nodes": 16, "view_ns": 42416473}
+TIMING {"boot": 3, "bytes_copied": 16777216, "data_pages": 4096, "direct_first": 1, "direct_ns": 104091, "index": 4, "mode": "eager", "nodes": 16, "view_ns": 42694025}
+TIMING {"boot": 3, "bytes_copied": 16777216, "data_pages": 4096, "direct_first": 0, "direct_ns": 84162, "index": 5, "mode": "eager", "nodes": 16, "view_ns": 41547548}
+TIMING {"boot": 3, "bytes_copied": 16777216, "data_pages": 4096, "direct_first": 1, "direct_ns": 101259, "index": 6, "mode": "eager", "nodes": 16, "view_ns": 43037628}
+TIMING_OK {"boot": 3, "mode": "eager", "original_intact": true, "rollback": true, "samples": 7}
+POLICY block
+TIMING {"boot": 3, "bytes_copied": 4096, "data_pages": 1, "direct_first": 1, "direct_ns": 142016, "index": 0, "mode": "block", "nodes": 1, "view_ns": 543354}
+TIMING {"boot": 3, "bytes_copied": 4096, "data_pages": 1, "direct_first": 0, "direct_ns": 254486, "index": 1, "mode": "block", "nodes": 1, "view_ns": 366268}
+TIMING {"boot": 3, "bytes_copied": 4096, "data_pages": 1, "direct_first": 1, "direct_ns": 298828, "index": 2, "mode": "block", "nodes": 1, "view_ns": 315255}
+TIMING {"boot": 3, "bytes_copied": 4096, "data_pages": 1, "direct_first": 0, "direct_ns": 246687, "index": 3, "mode": "block", "nodes": 1, "view_ns": 418731}
+TIMING {"boot": 3, "bytes_copied": 4096, "data_pages": 1, "direct_first": 1, "direct_ns": 113123, "index": 4, "mode": "block", "nodes": 1, "view_ns": 498744}
+TIMING {"boot": 3, "bytes_copied": 4096, "data_pages": 1, "direct_first": 0, "direct_ns": 66264, "index": 5, "mode": "block", "nodes": 1, "view_ns": 613628}
+TIMING {"boot": 3, "bytes_copied": 4096, "data_pages": 1, "direct_first": 1, "direct_ns": 130796, "index": 6, "mode": "block", "nodes": 1, "view_ns": 312145}
+TIMING_OK {"boot": 3, "mode": "block", "original_intact": true, "rollback": true, "samples": 7}
+BLOCKCOW PASS
+LAB_EXIT=0
+[   11.549487] reboot: Power down

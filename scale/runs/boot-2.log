@@ -1,0 +1,78 @@
+LAB_BOOT
+Linux (none) 6.8.0-155-generic #155-Ubuntu SMP PREEMPT_DYNAMIC Wed Dec  2 12:32:28 UTC 2026 x86_64 GNU/Linux
+/dev/root on / type ext4 (rw,relatime)
+devtmpfs on /dev type devtmpfs (rw,nosuid,noexec,relatime,size=1646228k,nr_inodes=411557,mode=755,inode64)
+proc on /proc type proc (rw,relatime)
+	ext4
+nodev	yolofs
+nodev	overlay
+nodev	blockcowfs
+POLICY block
+TIMING {"boot": 2, "bytes_copied": 4096, "data_pages": 1, "direct_first": 0, "direct_ns": 62307, "index": 0, "mib": 16, "mode": "block", "nodes": 1, "view_ns": 568664}
+TIMING {"boot": 2, "bytes_copied": 4096, "data_pages": 1, "direct_first": 1, "direct_ns": 132276, "index": 1, "mib": 16, "mode": "block", "nodes": 1, "view_ns": 432149}
+TIMING {"boot": 2, "bytes_copied": 4096, "data_pages": 1, "direct_first": 0, "direct_ns": 77323, "index": 2, "mib": 16, "mode": "block", "nodes": 1, "view_ns": 614108}
+TIMING {"boot": 2, "bytes_copied": 4096, "data_pages": 1, "direct_first": 1, "direct_ns": 420938, "index": 3, "mib": 16, "mode": "block", "nodes": 1, "view_ns": 524084}
+TIMING {"boot": 2, "bytes_copied": 4096, "data_pages": 1, "direct_first": 0, "direct_ns": 83719, "index": 4, "mib": 16, "mode": "block", "nodes": 1, "view_ns": 766366}
+TIMING {"boot": 2, "bytes_copied": 4096, "data_pages": 1, "direct_first": 1, "direct_ns": 434996, "index": 5, "mib": 16, "mode": "block", "nodes": 1, "view_ns": 389304}
+TIMING {"boot": 2, "bytes_copied": 4096, "data_pages": 1, "direct_first": 0, "direct_ns": 73705, "index": 6, "mib": 16, "mode": "block", "nodes": 1, "view_ns": 707637}
+TIMING_OK {"boot": 2, "mib": 16, "mode": "block", "original_intact": true, "rollback": true, "samples": 7}
+TIMING {"boot": 2, "bytes_copied": 4096, "data_pages": 1, "direct_first": 0, "direct_ns": 71637, "index": 0, "mib": 64, "mode": "block", "nodes": 1, "view_ns": 928316}
+TIMING {"boot": 2, "bytes_copied": 4096, "data_pages": 1, "direct_first": 1, "direct_ns": 501457, "index": 1, "mib": 64, "mode": "block", "nodes": 1, "view_ns": 666535}
+TIMING {"boot": 2, "bytes_copied": 4096, "data_pages": 1, "direct_first": 0, "direct_ns": 85624, "index": 2, "mib": 64, "mode": "block", "nodes": 1, "view_ns": 726508}
+TIMING {"boot": 2, "bytes_copied": 4096, "data_pages": 1, "direct_first": 1, "direct_ns": 484525, "index": 3, "mib": 64, "mode": "block", "nodes": 1, "view_ns": 495298}
+TIMING {"boot": 2, "bytes_copied": 4096, "data_pages": 1, "direct_first": 0, "direct_ns": 84326, "index": 4, "mib": 64, "mode": "block", "nodes": 1, "view_ns": 1063435}
+TIMING {"boot": 2, "bytes_copied": 4096, "data_pages": 1, "direct_first": 1, "direct_ns": 460755, "index": 5, "mib": 64, "mode": "block", "nodes": 1, "view_ns": 489611}
+TIMING {"boot": 2, "bytes_copied": 4096, "data_pages": 1, "direct_first": 0, "direct_ns": 64682, "index": 6, "mib": 64, "mode": "block", "nodes": 1, "view_ns": 973604}
+TIMING_OK {"boot": 2, "mib": 64, "mode": "block", "original_intact": true, "rollback": true, "samples": 7}
+TIMING {"boot": 2, "bytes_copied": 4096, "data_pages": 1, "direct_first": 0, "direct_ns": 55962, "index": 0, "mib": 256, "mode": "block", "nodes": 1, "view_ns": 783295}
+TIMING {"boot": 2, "bytes_copied": 4096, "data_pages": 1, "direct_first": 1, "direct_ns": 117906, "index": 1, "mib": 256, "mode": "block", "nodes": 1, "view_ns": 943328}
+TIMING {"boot": 2, "bytes_copied": 4096, "data_pages": 1, "direct_first": 0, "direct_ns": 64095, "index": 2, "mib": 256, "mode": "block", "nodes": 1, "view_ns": 1079725}
+TIMING {"boot": 2, "bytes_copied": 4096, "data_pages": 1, "direct_first": 1, "direct_ns": 136445, "index": 3, "mib": 256, "mode": "block", "nodes": 1, "view_ns": 963860}
+TIMING {"boot": 2, "bytes_copied": 4096, "data_pages": 1, "direct_first": 0, "direct_ns": 63551, "index": 4, "mib": 256, "mode": "block", "nodes": 1, "view_ns": 1093414}
+TIMING {"boot": 2, "bytes_copied": 4096, "data_pages": 1, "direct_first": 1, "direct_ns": 300353, "index": 5, "mib": 256, "mode": "block", "nodes": 1, "view_ns": 956191}
+TIMING {"boot": 2, "bytes_copied": 4096, "data_pages": 1, "direct_first": 0, "direct_ns": 67651, "index": 6, "mib": 256, "mode": "block", "nodes": 1, "view_ns": 1003331}
+TIMING_OK {"boot": 2, "mib": 256, "mode": "block", "original_intact": true, "rollback": true, "samples": 7}
+TIMING {"boot": 2, "bytes_copied": 4096, "data_pages": 1, "direct_first": 0, "direct_ns": 58605, "index": 0, "mib": 1, "mode": "block", "nodes": 1, "view_ns": 519320}
+TIMING {"boot": 2, "bytes_copied": 4096, "data_pages": 1, "direct_first": 1, "direct_ns": 115061, "index": 1, "mib": 1, "mode": "block", "nodes": 1, "view_ns": 321782}
+TIMING {"boot": 2, "bytes_copied": 4096, "data_pages": 1, "direct_first": 0, "direct_ns": 73936, "index": 2, "mib": 1, "mode": "block", "nodes": 1, "view_ns": 558346}
+TIMING {"boot": 2, "bytes_copied": 4096, "data_pages": 1, "direct_first": 1, "direct_ns": 291742, "index": 3, "mib": 1, "mode": "block", "nodes": 1, "view_ns": 299222}
+TIMING {"boot": 2, "bytes_copied": 4096, "data_pages": 1, "direct_first": 0, "direct_ns": 73756, "index": 4, "mib": 1, "mode": "block", "nodes": 1, "view_ns": 530757}
+TIMING {"boot": 2, "bytes_copied": 4096, "data_pages": 1, "direct_first": 1, "direct_ns": 115913, "index": 5, "mib": 1, "mode": "block", "nodes": 1, "view_ns": 500518}
+TIMING {"boot": 2, "bytes_copied": 4096, "data_pages": 1, "direct_first": 0, "direct_ns": 54092, "index": 6, "mib": 1, "mode": "block", "nodes": 1, "view_ns": 336944}
+TIMING_OK {"boot": 2, "mib": 1, "mode": "block", "original_intact": true, "rollback": true, "samples": 7}
+POLICY eager
+TIMING {"boot": 2, "bytes_copied": 16777216, "data_pages": 4096, "direct_first": 0, "direct_ns": 94520, "index": 0, "mib": 16, "mode": "eager", "nodes": 16, "view_ns": 38548474}
+TIMING {"boot": 2, "bytes_copied": 16777216, "data_pages": 4096, "direct_first": 1, "direct_ns": 139504, "index": 1, "mib": 16, "mode": "eager", "nodes": 16, "view_ns": 38070358}
+TIMING {"boot": 2, "bytes_copied": 16777216, "data_pages": 4096, "direct_first": 0, "direct_ns": 88992, "index": 2, "mib": 16, "mode": "eager", "nodes": 16, "view_ns": 36031234}
+TIMING {"boot": 2, "bytes_copied": 16777216, "data_pages": 4096, "direct_first": 1, "direct_ns": 117639, "index": 3, "mib": 16, "mode": "eager", "nodes": 16, "view_ns": 36657467}
+TIMING {"boot": 2, "bytes_copied": 16777216, "data_pages": 4096, "direct_first": 0, "direct_ns": 91226, "index": 4, "mib": 16, "mode": "eager", "nodes": 16, "view_ns": 35476241}
+TIMING {"boot": 2, "bytes_copied": 16777216, "data_pages": 4096, "direct_first": 1, "direct_ns": 120633, "index": 5, "mib": 16, "mode": "eager", "nodes": 16, "view_ns": 36785414}
+TIMING {"boot": 2, "bytes_copied": 16777216, "data_pages": 4096, "direct_first": 0, "direct_ns": 87900, "index": 6, "mib": 16, "mode": "eager", "nodes": 16, "view_ns": 35720443}
+TIMING_OK {"boot": 2, "mib": 16, "mode": "eager", "original_intact": true, "rollback": true, "samples": 7}
+TIMING {"boot": 2, "bytes_copied": 67108864, "data_pages": 16384, "direct_first": 0, "direct_ns": 92173, "index": 0, "mib": 64, "mode": "eager", "nodes": 64, "view_ns": 141802265}
+TIMING {"boot": 2, "bytes_copied": 67108864, "data_pages": 16384, "direct_first": 1, "direct_ns": 214307, "index": 1, "mib": 64, "mode": "eager", "nodes": 64, "view_ns": 145707505}
+TIMING {"boot": 2, "bytes_copied": 67108864, "data_pages": 16384, "direct_first": 0, "direct_ns": 176210, "index": 2, "mib": 64, "mode": "eager", "nodes": 64, "view_ns": 154616809}
+TIMING {"boot": 2, "bytes_copied": 67108864, "data_pages": 16384, "direct_first": 1, "direct_ns": 120422, "index": 3, "mib": 64, "mode": "eager", "nodes": 64, "view_ns": 146128316}
+TIMING {"boot": 2, "bytes_copied": 67108864, "data_pages": 16384, "direct_first": 0, "direct_ns": 88340, "index": 4, "mib": 64, "mode": "eager", "nodes": 64, "view_ns": 148977706}
+TIMING {"boot": 2, "bytes_copied": 67108864, "data_pages": 16384, "direct_first": 1, "direct_ns": 126336, "index": 5, "mib": 64, "mode": "eager", "nodes": 64, "view_ns": 170784422}
+TIMING {"boot": 2, "bytes_copied": 67108864, "data_pages": 16384, "direct_first": 0, "direct_ns": 121778, "index": 6, "mib": 64, "mode": "eager", "nodes": 64, "view_ns": 178357721}
+TIMING_OK {"boot": 2, "mib": 64, "mode": "eager", "original_intact": true, "rollback": true, "samples": 7}
+TIMING {"boot": 2, "bytes_copied": 268435456, "data_pages": 65536, "direct_first": 0, "direct_ns": 125910, "index": 0, "mib": 256, "mode": "eager", "nodes": 256, "view_ns": 802673574}
+TIMING {"boot": 2, "bytes_copied": 268435456, "data_pages": 65536, "direct_first": 1, "direct_ns": 108707, "index": 1, "mib": 256, "mode": "eager", "nodes": 256, "view_ns": 723715188}
+TIMING {"boot": 2, "bytes_copied": 268435456, "data_pages": 65536, "direct_first": 0, "direct_ns": 211185, "index": 2, "mib": 256, "mode": "eager", "nodes": 256, "view_ns": 785756513}
+TIMING {"boot": 2, "bytes_copied": 268435456, "data_pages": 65536, "direct_first": 1, "direct_ns": 126475, "index": 3, "mib": 256, "mode": "eager", "nodes": 256, "view_ns": 730081669}
+TIMING {"boot": 2, "bytes_copied": 268435456, "data_pages": 65536, "direct_first": 0, "direct_ns": 153048, "index": 4, "mib": 256, "mode": "eager", "nodes": 256, "view_ns": 763623476}
+TIMING {"boot": 2, "bytes_copied": 268435456, "data_pages": 65536, "direct_first": 1, "direct_ns": 310672, "index": 5, "mib": 256, "mode": "eager", "nodes": 256, "view_ns": 726245478}
+TIMING {"boot": 2, "bytes_copied": 268435456, "data_pages": 65536, "direct_first": 0, "direct_ns": 86632, "index": 6, "mib": 256, "mode": "eager", "nodes": 256, "view_ns": 707014735}
+TIMING_OK {"boot": 2, "mib": 256, "mode": "eager", "original_intact": true, "rollback": true, "samples": 7}
+TIMING {"boot": 2, "bytes_copied": 1048576, "data_pages": 256, "direct_first": 0, "direct_ns": 69518, "index": 0, "mib": 1, "mode": "eager", "nodes": 1, "view_ns": 2705265}
+TIMING {"boot": 2, "bytes_copied": 1048576, "data_pages": 256, "direct_first": 1, "direct_ns": 125237, "index": 1, "mib": 1, "mode": "eager", "nodes": 1, "view_ns": 2948962}
+TIMING {"boot": 2, "bytes_copied": 1048576, "data_pages": 256, "direct_first": 0, "direct_ns": 72308, "index": 2, "mib": 1, "mode": "eager", "nodes": 1, "view_ns": 3107180}
+TIMING {"boot": 2, "bytes_copied": 1048576, "data_pages": 256, "direct_first": 1, "direct_ns": 144189, "index": 3, "mib": 1, "mode": "eager", "nodes": 1, "view_ns": 2781179}
+TIMING {"boot": 2, "bytes_copied": 1048576, "data_pages": 256, "direct_first": 0, "direct_ns": 65651, "index": 4, "mib": 1, "mode": "eager", "nodes": 1, "view_ns": 2944975}
+TIMING {"boot": 2, "bytes_copied": 1048576, "data_pages": 256, "direct_first": 1, "direct_ns": 141025, "index": 5, "mib": 1, "mode": "eager", "nodes": 1, "view_ns": 3044431}
+TIMING {"boot": 2, "bytes_copied": 1048576, "data_pages": 256, "direct_first": 0, "direct_ns": 92345, "index": 6, "mib": 1, "mode": "eager", "nodes": 1, "view_ns": 2911425}
+TIMING_OK {"boot": 2, "mib": 1, "mode": "eager", "original_intact": true, "rollback": true, "samples": 7}
+BLOCKCOW PASS
+LAB_EXIT=0
+[   46.782717] reboot: Power down

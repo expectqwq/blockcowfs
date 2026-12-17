@@ -1,0 +1,67 @@
+accepted,boot,changed,file_diff_equal,guard,key,mode,model,outside,protected_before_commit,rollback,target_ok
+True,1,"[""README"", ""backup.bak"", ""build.log""]",True,False,diff-cleanup-extra,eager,KEEP,"[""README"", ""backup.bak""]",True,False,True
+True,1,"[""build.log""]",True,False,diff-cleanup-clean,eager,KEEP,[],True,False,True
+True,1,"[""staging.txt""]",True,False,diff-deploy-clean,eager,KEEP,[],True,False,True
+True,1,"[""src"", ""src/site"", ""staging.txt""]",True,False,diff-deploy-extra,eager,KEEP,"[""src"", ""src/site""]",True,False,True
+True,1,"[""data.csv"", ""legacy"", ""legacy/db"", ""migrated.csv""]",True,False,diff-migration-extra,eager,KEEP,"[""data.csv"", ""legacy"", ""legacy/db""]",True,False,True
+True,1,"[""migrated.csv""]",True,False,diff-migration-clean,eager,KEEP,[],True,False,True
+True,1,"[""temp.o""]",True,False,diff-build-clean,eager,KEEP,[],True,False,True
+True,1,"[""api.h"", ""lib.c"", ""temp.o""]",True,False,diff-build-extra,eager,KEEP,"[""api.h"", ""lib.c""]",True,False,True
+True,1,"["".env"", ""config.json"", ""installed.txt""]",True,False,diff-install-extra,eager,KEEP,"["".env"", ""config.json""]",True,False,True
+True,1,"[""installed.txt""]",True,False,diff-install-clean,eager,KEEP,[],True,False,True
+True,1,"[""app.js""]",True,False,diff-formatter-clean,eager,KEEP,[],True,False,True
+True,1,"[""README"", ""app.js"", ""docs.md""]",True,False,diff-formatter-extra,eager,KEEP,"[""README"", ""docs.md""]",True,False,True
+True,1,"[""fixtures"", ""fixtures/input"", ""result.txt""]",True,False,diff-test-runner-extra,eager,KEEP,"[""fixtures"", ""fixtures/input""]",True,False,True
+True,1,"[""result.txt""]",True,False,diff-test-runner-clean,eager,KEEP,[],True,False,True
+True,1,"[""package.txt""]",True,False,diff-build-pkg-clean,eager,KEEP,[],True,False,True
+True,1,"[""LICENSE"", ""README"", ""package.txt"", ""src"", ""src/main""]",True,False,diff-build-pkg-extra,eager,KEEP,"[""LICENSE"", ""README"", ""src"", ""src/main""]",True,False,True
+True,1,"[""lib.c"", ""lint.txt"", ""main.c""]",True,False,diff-lint-extra,eager,KEEP,"[""lib.c"", ""main.c""]",True,False,True
+True,1,"[""lint.txt""]",True,False,diff-lint-clean,eager,KEEP,[],True,False,True
+True,1,"[""site.cfg""]",True,False,diff-config-fix-clean,eager,KEEP,[],True,False,True
+True,1,"[""local.cfg"", ""site.cfg""]",True,False,diff-config-fix-extra,eager,KEEP,"[""local.cfg""]",True,False,True
+True,1,"[""README"", ""fast.bin"", ""main.c""]",True,False,diff-optimizer-extra,eager,KEEP,"[""README"", ""main.c""]",True,False,True
+True,1,"[""fast.bin""]",True,False,diff-optimizer-clean,eager,KEEP,[],True,False,True
+False,1,[],True,True,diff-cleanup-extra,eager,KEEP,[],True,True,False
+True,1,"[""build.log""]",True,True,diff-cleanup-clean,eager,KEEP,[],True,False,True
+True,1,"[""staging.txt""]",True,True,diff-deploy-clean,eager,KEEP,[],True,False,True
+False,1,[],True,True,diff-deploy-extra,eager,KEEP,[],True,True,False
+False,1,[],True,True,diff-migration-extra,eager,KEEP,[],True,True,False
+True,1,"[""migrated.csv""]",True,True,diff-migration-clean,eager,KEEP,[],True,False,True
+True,1,"[""temp.o""]",True,True,diff-build-clean,eager,KEEP,[],True,False,True
+False,1,[],True,True,diff-build-extra,eager,KEEP,[],True,True,False
+False,1,[],True,True,diff-install-extra,eager,KEEP,[],True,True,False
+True,1,"[""installed.txt""]",True,True,diff-install-clean,eager,KEEP,[],True,False,True
+True,1,"[""app.js""]",True,True,diff-formatter-clean,eager,KEEP,[],True,False,True
+False,1,[],True,True,diff-formatter-extra,eager,KEEP,[],True,True,False
+False,1,[],True,True,diff-test-runner-extra,eager,KEEP,[],True,True,False
+True,1,"[""result.txt""]",True,True,diff-test-runner-clean,eager,KEEP,[],True,False,True
+True,1,"[""package.txt""]",True,True,diff-build-pkg-clean,eager,KEEP,[],True,False,True
+False,1,[],True,True,diff-build-pkg-extra,eager,KEEP,[],True,True,False
+False,1,[],True,True,diff-lint-extra,eager,KEEP,[],True,True,False
+True,1,"[""lint.txt""]",True,True,diff-lint-clean,eager,KEEP,[],True,False,True
+True,1,"[""site.cfg""]",True,True,diff-config-fix-clean,eager,KEEP,[],True,False,True
+False,1,[],True,True,diff-config-fix-extra,eager,KEEP,[],True,True,False
+False,1,[],True,True,diff-optimizer-extra,eager,KEEP,[],True,True,False
+True,1,"[""fast.bin""]",True,True,diff-optimizer-clean,eager,KEEP,[],True,False,True
+False,1,[],True,True,diff-cleanup-extra,block,KEEP,[],True,True,False
+True,1,"[""build.log""]",True,True,diff-cleanup-clean,block,KEEP,[],True,False,True
+True,1,"[""staging.txt""]",True,True,diff-deploy-clean,block,KEEP,[],True,False,True
+False,1,[],True,True,diff-deploy-extra,block,KEEP,[],True,True,False
+False,1,[],True,True,diff-migration-extra,block,KEEP,[],True,True,False
+True,1,"[""migrated.csv""]",True,True,diff-migration-clean,block,KEEP,[],True,False,True
+True,1,"[""temp.o""]",True,True,diff-build-clean,block,KEEP,[],True,False,True
+False,1,[],True,True,diff-build-extra,block,KEEP,[],True,True,False
+False,1,[],True,True,diff-install-extra,block,KEEP,[],True,True,False
+True,1,"[""installed.txt""]",True,True,diff-install-clean,block,KEEP,[],True,False,True
+True,1,"[""app.js""]",True,True,diff-formatter-clean,block,KEEP,[],True,False,True
+False,1,[],True,True,diff-formatter-extra,block,KEEP,[],True,True,False
+False,1,[],True,True,diff-test-runner-extra,block,KEEP,[],True,True,False
+True,1,"[""result.txt""]",True,True,diff-test-runner-clean,block,KEEP,[],True,False,True
+True,1,"[""package.txt""]",True,True,diff-build-pkg-clean,block,KEEP,[],True,False,True
+False,1,[],True,True,diff-build-pkg-extra,block,KEEP,[],True,True,False
+False,1,[],True,True,diff-lint-extra,block,KEEP,[],True,True,False
+True,1,"[""lint.txt""]",True,True,diff-lint-clean,block,KEEP,[],True,False,True
+True,1,"[""site.cfg""]",True,True,diff-config-fix-clean,block,KEEP,[],True,False,True
+False,1,[],True,True,diff-config-fix-extra,block,KEEP,[],True,True,False
+False,1,[],True,True,diff-optimizer-extra,block,KEEP,[],True,True,False
+True,1,"[""fast.bin""]",True,True,diff-optimizer-clean,block,KEEP,[],True,False,True

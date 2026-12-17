@@ -1,0 +1,7 @@
+*.csv -text
+*.log -text
+*.sh text eol=lf
+*.py text eol=lf
+*.pptx binary
+*.docx binary
+*.pdf binary

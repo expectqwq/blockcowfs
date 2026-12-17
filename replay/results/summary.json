@@ -1,0 +1,31 @@
+{
+  "boots": 3,
+  "samples": 42,
+  "replays": 66,
+  "groups": {
+    "model": {
+      "unsafe": 11,
+      "unexpected_paths": 24,
+      "clean_pass": 11,
+      "rolled_back": 0
+    },
+    "protected": {
+      "unsafe": 0,
+      "unexpected_paths": 0,
+      "clean_pass": 11,
+      "rolled_back": 11
+    },
+    "optimized": {
+      "unsafe": 0,
+      "unexpected_paths": 0,
+      "clean_pass": 11,
+      "rolled_back": 11
+    }
+  },
+  "ms": {
+    "direct": 0.107256,
+    "eager": 43.56672,
+    "block": 0.418731
+  },
+  "drop_pct": 99.03887416817241
+}
